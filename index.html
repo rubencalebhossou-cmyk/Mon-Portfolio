@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio personnel de Caleb Hossou - Développeur web front-end">
+  <title>Portfolio - Caleb Hossou</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Partie 1 : En-tête et navigation -->
+  <header class="site-header" role="banner">
+    <div class="container header-content">
+      <a href="#hero" class="logo">Portfolio</a>
+      <nav id="main-nav" class="site-nav" aria-label="Navigation principale">
+        <a href="#hero">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Me contacter</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Partie 2 : Section Hero (accueil) -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Caleb HOSSOU / développeur web.</h1>
+        <p class="lead">Je conçois des sites responsives, accessibles et performants avec HTML, CSS et JavaScript.</p>
+        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+      </div>
+    </section>
+
+    <!-- Partie 3 : Section À propos -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">À propos</h2>
+        <div class="about-grid">
+          <div>
+            <p>Passionné par l’architecture de l’information et la clarté visuelle, j’accompagne les marques dans la création de produits digitaux performants. Mon approche repose sur une analyse rigoureuse des besoins utilisateurs et une exécution esthétique sans fioritures.</p>
+            <p>Basé au Bénin, je travaille en freelance avec des startups et des entreprises établies pour transformer des concepts complexes en interfaces intuitives.</p>
+          </div>
+          <figure class="about-visual" aria-hidden="true">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <img src="assets/images/photo-profil.png" alt="Portrait de Caleb Hossou">
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partie 4 : Section Compétences -->
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title">Compétences</h2>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>FRONTEND</h3>
+            <ul>
+              <li>HTML5 / Semantic Web</li>
+              <li>CSS3 / Responsive</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Design adaptatif</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>OUTILS</h3>
+            <ul>
+              <li>Figma / Prototypage avancé</li>
+              <li>Adobe Creative Suite</li>
+              <li>Git / GitHub</li>
+              <li>Notion / Gestion de projet</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partie 5 : Section Projets -->
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projets</h2>
+        <p class="section-intro">Quelques réalisations en HTML, CSS et JavaScript.</p>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Calculateur de prêt</h3>
+            <img src="assets/images/Calculateur_de_prêt.jpg" alt="Image illustrative du calculateur de prêt">
+            <p>Interface interactive pour calculer les mensualités d'un prêt avec validation et feedback utilisateur.</p>
+          </article>
+          <article class="project-card">
+            <h3>Horloge en temps réel</h3>
+            <img src="assets/images/Horloge_en_temps_reel.jpg" alt="Image illustrative de l'horloge en temps réel">
+            <p>Affiche l'heure et la date du jour en français, mise à jour chaque seconde.</p>
+          </article>
+          <article class="project-card">
+            <h3>Analyseur de texte</h3>
+            <img src="assets/images/Analyseur_de_texte.jpg" alt="Image illustrative de l'analyseur de texte">
+            <p>Saisie et analyse en direct : longueur, sous-chaîne, majuscules et nombre de mots.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partie 6 : Section Contact avec formulaire -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Contact</h2>
+        <p>Écrivez-moi un message pour discuter d'un projet ou d'une collaboration.</p>
+        
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" required placeholder="Votre nom complet">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" name="email" required placeholder="exemple@email.com">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Votre message ici..."></textarea>
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Partie 7 : Pied de page -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <p>© 2026 Caleb HOSSOU - Portfolio personnel.</p>
+      <div class="footer-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

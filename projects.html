@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projets de Caleb Hossou - Développeur web front-end">
+  <title>Projets - Portfolio Caleb Hossou</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-content">
+      <a href="index.html" class="logo">PROJETS</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#about">À propos</a>
+        <a href="index.html#skills">Compétences</a>
+        <a href="projects.html">Projets</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header" id="projects" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">Mes Projets</h1>
+        <p>Découvrez quelques réalisations techniques et fonctionnelles réalisées en HTML, CSS et JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="project-details">
+      <div class="container">
+        <article class="project-detail">
+          <h2>Calculateur de prêt</h2>
+          <img src="assets/images/Calculateur_de_prêt.jpg" alt="Image illustrative du calculateur de prêt">
+          <p>Une interface interactive qui permet de calculer les mensualités d'un prêt immobilier. Le projet inclut :</p>
+          <ul>
+            <li>Validation JavaScript des champs (montant, taux, durée)</li>
+            <li>Calcul automatique de la mensualité selon la formule financière</li>
+            <li>Affichage du coût total et des intérêts</li>
+            <li>Devise en FCFA</li>
+            <li>Design responsive</li>
+          </ul>
+        </article>
+
+        <article class="project-detail">
+          <h2>Horloge en temps réel</h2>
+          <img src="assets/images/Horloge_en_temps_reel.jpg" alt="Image illustrative de l'horloge en temps réel">
+          <p>Un projet qui affiche l'heure et la date actuelles en français, avec une actualisation chaque seconde. Les caractéristiques incluent :</p>
+          <p>Une page affichant l'heure et la date actuelles, avec actualisation chaque seconde. Caractéristiques :</p>
+          <ul>
+            <li>Heure au format HH:MM:SS</li>
+            <li>Date en français (jour de la semaine, date complète)</li>
+            <li>Première lettre en majuscule</li>
+            <li>Mise à jour via setInterval</li>
+            <li>Design sobre et lisible</li>
+          </ul>
+        </article>
+
+        <article class="project-detail">
+          <h2>Analyseur de texte</h2>
+          <img src="assets/images/Analyseur_de_texte.jpg" alt="Image illustrative de l'analyseur de texte">
+          <p>Un outil permettant d'analyser une chaîne de caractères saisie en direct. Fonctionnalités :</p>
+          <ul>
+            <li>Affichage de la longueur de la chaîne</li>
+            <li>Extraction des 3 premiers caractères</li>
+            <li>Conversion en majuscules</li>
+            <li>Comptage des mots</li>
+            <li>Mise à jour instantanée à chaque saisie</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <p>© 2026 Caleb HOSSOU - Portfolio personnel.</p>
+      <div class="footer-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
